@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "question": "Does registering make my company a member?",
+      "answer": "No. Registration tells us about your business so that we can review it. If you are approved, you may begin the procedure for full membership."
+    },
+    {
+      "question": "Will I hear back if I am not approved?",
+      "answer": "Yes. We write to every company and partner that registers, whether the answer is yes or no."
+    },
+    {
+      "question": "Is there a membership fee?",
+      "answer": "Details of any fee are shared with approved companies before they begin full membership."
+    },
+    {
+      "question": "Does ACHN fund its members?",
+      "answer": "No. We help you prepare and introduce you to institutions that may fund you. The decision is theirs."
+    },
+    {
+      "question": "My company is outside Nigeria. Can I register?",
+      "answer": "We are starting in Nigeria. If you supply, fund or work with Nigerian consumer health businesses, register as a partner."
+    }
+  ]
+}

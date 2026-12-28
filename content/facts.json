@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "figure": "75%",
+      "text": "of Nigeria’s health spending, or close to it, comes straight out of people’s own pockets.",
+      "sourceNote": "World Bank report, cited by",
+      "sourceName": "Nairametrics, 2024",
+      "sourceUrl": "https://nairametrics.com/2024/09/03/out-of-pocket-expenses-dominate-nigerias-health-spending-at-75-report/"
+    },
+    {
+      "figure": "$3 million",
+      "text": "is about what Nigerian healthtech startups raised in 2025, down from nearly $55 million in 2023.",
+      "sourceNote": "State of Healthtech in Nigeria 2026, reported by",
+      "sourceName": "TechCabal",
+      "sourceUrl": "https://techcabal.com/2026/05/29/nigeria-added-65-healthtech-startups-after-covid-19-says-report/"
+    },
+    {
+      "figure": "120 days",
+      "text": "is how many working days it can take to register a food product, according to a NAFDAC director.",
+      "sourceNote": "Reported by",
+      "sourceName": "allAfrica, November 2026",
+      "sourceUrl": "https://allafrica.com/stories/202611180249.html"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "top": [
+    {
+      "name": "Sam (surname to be added)",
+      "office": "President",
+      "bio": "A short biography will appear here.",
+      "photo": null
+    },
+    {
+      "name": "Ifedolapo Oyewale",
+      "office": "Deputy President",
+      "bio": "A short biography will appear here.",
+      "photo": null
+    }
+  ],
+  "others": [
+    {
+      "name": "Name to be added",
+      "office": "Secretary-General",
+      "bio": "Runs the secretariat, records and communication.",
+      "photo": null
+    },
+    {
+      "name": "Name to be added",
+      "office": "Treasurer",
+      "bio": "Looks after income, spending and accounts.",
+      "photo": null
+    },
+    {
+      "name": "Name to be added",
+      "office": "Director of Membership and Programmes",
+      "bio": "Oversees registrations and services to members.",
+      "photo": null
+    },
+    {
+      "name": "Name to be added",
+      "office": "Director of Partnerships and Funding",
+      "bio": "Leads work with funders and commercial partners.",
+      "photo": null
+    }
+  ]
+}
