@@ -18,7 +18,7 @@ export default async function Resources() {
 <li><a href="https://www.cac.gov.ng/">Corporate Affairs Commission</a>
 <p>Company and business name registration.</p></li>
 <li><a href="https://nafdac.gov.ng/">NAFDAC</a>
-<p>Rules and guidelines for registering food, medicines, supplements and cosmetics.</p></li>
+<p>Rules and guidelines for registering supplements, cosmetics and food products.</p></li>
 <li><a href="https://pcn.gov.ng/">Pharmacy Council of Nigeria</a>
 <p>Registration of pharmacists and pharmacy premises.</p></li>
 <li><a href="https://smedan.gov.ng/">SMEDAN</a>

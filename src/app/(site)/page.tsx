@@ -4,7 +4,7 @@ import { Drawing } from "@/components/Drawing";
 import { HeroArt } from "@/components/HeroArt";
 import { getBanner } from "@/lib/content";
 
-const SECTORS = [["pill", "Over-the-counter medicines"], ["jar", "Vitamins and supplements"], ["tube", "Personal care"], ["test", "Self-testing"], ["shop", "Retail pharmacy"], ["phone", "Digital health"]];
+const SECTORS = [["jar", "Vitamins and supplements"], ["tube", "Personal care"], ["test", "Self-testing"], ["shop", "Retail pharmacy"], ["phone", "Digital health and wearables"], ["stones", "Wellness services and therapies"]];
 
 export default async function Home() {
   const { title, lead } = await getBanner("home");
